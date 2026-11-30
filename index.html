@@ -4,40 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Delululand</title>
-<meta name="description" content="Delululand UG (haftungsbeschränkt) – wir bauen WUP, die Live-Karte für echte Momente in Berlin.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👀</text></svg>">
-<style>
-  :root { --bg:#0E1020; --surface:#1A1D33; --ink:#F2F0FF; --muted:#9A9CB8; --pink:#FF3EA5; --cyan:#29E7F2; --lime:#C6FF3D; }
-  * { box-sizing: border-box; }
-  body { margin:0; min-height:100vh; display:flex; flex-direction:column; background:var(--bg); color:var(--ink);
-         font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-  main { flex:1; max-width: 760px; width:100%; margin: 0 auto; padding: 72px 16px 48px; }
-  .kicker { color: var(--cyan); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; }
-  h1 { font-size: clamp(40px, 9vw, 72px); line-height: 1.05; margin: 8px 0 20px;
-       background: linear-gradient(90deg, var(--pink), var(--cyan)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  p.lead { font-size: 20px; max-width: 36em; }
-  .card { margin-top: 40px; background: var(--surface); border-radius: 18px; padding: 22px; box-shadow: 0 0 40px #FF3EA522; }
-  .card h2 { margin: 8px 0 6px; font-size: 22px; }
-  .card p { margin: 0 0 12px; color: var(--muted); }
-  .pill { display:inline-block; background: var(--lime); color:#000; font-weight:600; font-size:13px; border-radius:999px; padding:2px 10px; }
-  a { color: var(--pink); }
-  footer { max-width:760px; width:100%; margin:0 auto; padding: 24px 16px 40px; color: var(--muted); font-size: 14px;
-           display:flex; gap:18px; flex-wrap:wrap; }
-  footer a { color: var(--muted); }
-</style>
+<meta name="description" content="Delululand UG (haftungsbeschränkt), Berlin: WUP und weitere Projekte.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☀️</text></svg>">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="scene" aria-hidden="true">
+  <div class="sun"></div>
+  <div class="cloud c1"><svg viewBox="0 0 200 100" aria-hidden="true"><g fill="#fff"><circle cx="55" cy="62" r="30"/><circle cx="90" cy="45" r="38"/><circle cx="132" cy="55" r="32"/><circle cx="160" cy="70" r="22"/><rect x="40" y="62" width="135" height="30" rx="15"/></g></svg></div><div class="cloud c2"><svg viewBox="0 0 200 100" aria-hidden="true"><g fill="#fff"><circle cx="55" cy="62" r="30"/><circle cx="90" cy="45" r="38"/><circle cx="132" cy="55" r="32"/><circle cx="160" cy="70" r="22"/><rect x="40" y="62" width="135" height="30" rx="15"/></g></svg></div>
+  <div class="cloud c3"><svg viewBox="0 0 200 100" aria-hidden="true"><g fill="#fff"><circle cx="55" cy="62" r="30"/><circle cx="90" cy="45" r="38"/><circle cx="132" cy="55" r="32"/><circle cx="160" cy="70" r="22"/><rect x="40" y="62" width="135" height="30" rx="15"/></g></svg></div><div class="cloud c4"><svg viewBox="0 0 200 100" aria-hidden="true"><g fill="#fff"><circle cx="55" cy="62" r="30"/><circle cx="90" cy="45" r="38"/><circle cx="132" cy="55" r="32"/><circle cx="160" cy="70" r="22"/><rect x="40" y="62" width="135" height="30" rx="15"/></g></svg></div>
+  <div class="hills"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+ <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A6DD5E"/><stop offset="1" stop-color="#6CBF3F"/></linearGradient>
+ <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ED24E"/><stop offset="1" stop-color="#4FA532"/></linearGradient>
+ <linearGradient id="h3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#74C440"/><stop offset="1" stop-color="#3A8A26"/></linearGradient>
+</defs>
+<path fill="url(#h1)" d="M0 150 C 180 70, 360 70, 520 120 S 860 40, 1040 100 S 1320 80, 1440 120 V320 H0Z"/>
+<path fill="url(#h2)" d="M0 210 C 200 140, 420 150, 620 190 S 900 120, 1120 170 S 1360 150, 1440 180 V320 H0Z"/>
+<path fill="url(#h3)" d="M0 270 C 260 220, 520 230, 720 255 S 1120 215, 1440 250 V320 H0Z"/>
+</svg></div>
+</div>
+<nav><a href="index.html" aria-current="page">Start</a><a href="projekte.html">Projekte</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
 <main>
-  <div class="kicker">Delululand UG (haftungsbeschränkt) · Berlin</div>
-  <h1>Apps für echte Momente.</h1>
-  <p class="lead">Wir bauen kleine, verspielte Apps, die Menschen in ihrer Stadt zusammenbringen – ohne Werbung, ohne Tracking.</p>
-
-  <div class="card">
-    <span class="pill">In der Testphase</span>
-    <h2>WUP – What's Up</h2>
-    <p>Die Live-Karte für Berlin: Was passiert gerade in deinem Kiez? Spots setzen, bestätigen, Freunde auf Bezirksebene sehen. Jeder Spot lebt 24 Stunden.</p>
-    <a href="wup/datenschutz.html">Datenschutzerklärung WUP</a>
-  </div>
+  <h1 class="wordmark" aria-label="Delululand"><span class="r" style="--i:0">D</span><span class="y" style="--i:1">E</span><span class="b" style="--i:2">L</span><span class="g" style="--i:3">U</span><span class="r" style="--i:4">L</span><span class="b" style="--i:5">U</span><span class="y" style="--i:6">L</span><span class="g" style="--i:7">A</span><span class="r" style="--i:8">N</span><span class="y" style="--i:9">D</span></h1>
+  <p class="handle">@delululand.de</p>
+  <p class="lead">Wir bauen kleine, fröhliche Apps und Projekte aus Berlin – ohne Werbung, ohne Tracking, mit viel Herz.</p>
+  <div class="cta"><a class="button" href="projekte.html">Unsere Projekte</a></div>
 </main>
 <footer>
   <span>© 2026 Delululand UG (haftungsbeschränkt)</span>
