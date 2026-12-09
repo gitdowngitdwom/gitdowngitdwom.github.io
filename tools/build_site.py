@@ -4,6 +4,7 @@ from pathlib import Path
 
 SITE = Path(sys.argv[1])
 WUP_PRIVACY = Path(sys.argv[2])
+WUP_TERMS = WUP_PRIVACY.with_name("nutzungsbedingungen.html")  # liegt neben der Datenschutzerklärung
 
 FONTS = None
 
@@ -93,7 +94,7 @@ page("projekte.html", "Delululand – Projekte", '''<main>
       <span class="tag">Testphase</span>
       <h2>WUP – What's Up</h2>
       <p>Die Live-Karte für Berlin: Was passiert gerade in deinem Kiez? Spots setzen, bestätigen, Freunde auf Bezirksebene sehen. Jeder Spot lebt 24 Stunden.</p>
-      <div class="links"><a href="wup/">Mehr &amp; Support</a><a href="wup/datenschutz.html">Datenschutz</a></div>
+      <div class="links"><a href="wup/">Mehr &amp; Support</a><a href="wup/datenschutz.html">Datenschutz</a><a href="wup/nutzungsbedingungen.html">Nutzungsbedingungen</a></div>
     </article>
     <article class="card project" style="--c:var(--blue)">
       <span class="tag">Bald</span>
@@ -112,12 +113,14 @@ page("wup/index.html", "WUP – Delululand", '''<main class="legal">
   <div class="card">
     <h1>WUP – What's Up</h1>
     <p>WUP ist eine spielerische Live-Karte für echte Momente in Berlin. Du setzt Spots, andere bestätigen sie, nach 24 Stunden verschwinden sie wieder. Freunde sehen höchstens deinen Bezirk – und nur, wenn du das willst.</p>
-    <p>WUP ist gerade in einer geschlossenen Testphase über TestFlight.</p>
+    <p>WUP ist gerade in einer Testphase über TestFlight.</p>
     <h2>Support &amp; Kontakt</h2>
     <p>Fragen, Fehler oder Wünsche? Schreib uns: <a href="mailto:info@delululand.de">info@delululand.de</a><br>
-    Bitte nenne deinen Freundescode (Freunde-Tab), wenn es um dein Konto geht.</p>
+    Bitte nenne deinen Anzeigenamen, wenn es um dein Konto geht. Löschen kannst du dein Konto jederzeit selbst in der App: „Mein Level“ → „Konto löschen“.</p>
+    <h2>Inhalte melden</h2>
+    <p>Spots und Kommentare kannst du direkt in der App melden, Personen blockieren. Wir prüfen Meldungen innerhalb von 24 Stunden. Hinweise auf rechtswidrige Inhalte gehen auch per E-Mail an <a href="mailto:info@delululand.de">info@delululand.de</a>.</p>
     <h2>Rechtliches</h2>
-    <p><a href="datenschutz.html">Datenschutzerklärung WUP</a> · <a href="../impressum.html">Impressum</a></p>
+    <p><a href="nutzungsbedingungen.html">Nutzungsbedingungen WUP</a> · <a href="datenschutz.html">Datenschutzerklärung WUP</a> · <a href="../impressum.html">Impressum</a></p>
   </div>
 </main>''', description="WUP – die Live-Karte für Berlin. Support und Datenschutz.")
 
@@ -126,7 +129,8 @@ for name, title in [("impressum.html", "Delululand – Impressum"), ("datenschut
     inner = re.sub(r"\n?<p><a href=\"\./\">Startseite</a>.*?</p>", "", inner)
     page(name, title, f'<main class="legal"><div class="card">\n{inner}\n</div></main>', current=name, noindex=True)
 
-wup_inner = main_inner(WUP_PRIVACY).replace('href="impressum.html"', 'href="../impressum.html"')
-page("wup/datenschutz.html", "WUP – Datenschutzerklärung",
-     f'<main class="legal"><div class="card">\n{wup_inner}\n</div></main>', noindex=True)
+for source, path, title in [(WUP_PRIVACY, "wup/datenschutz.html", "WUP – Datenschutzerklärung"),
+                            (WUP_TERMS, "wup/nutzungsbedingungen.html", "WUP – Nutzungsbedingungen")]:
+    wup_inner = main_inner(source).replace('href="impressum.html"', 'href="../impressum.html"')
+    page(path, title, f'<main class="legal"><div class="card">\n{wup_inner}\n</div></main>', noindex=True)
 print("ok")
