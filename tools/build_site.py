@@ -111,18 +111,22 @@ page("projekte.html", "Delululand – Projekte", '''<main>
 
 page("wup/index.html", "WUP – Delululand", '''<main class="legal">
   <div class="card">
-    <h1>WUP – What's Up</h1>
-    <p>WUP ist eine spielerische Live-Karte für echte Momente in Berlin. Du setzt Spots, andere bestätigen sie, nach 24 Stunden verschwinden sie wieder. Freunde sehen höchstens deinen Bezirk – und nur, wenn du das willst.</p>
+    <h1>WUP – Live-Karte</h1>
+    <p>WUP zeigt dir auf einer Karte, was gerade um dich herum passiert. Du setzt Spots, andere bestätigen sie, nach 24 Stunden verschwinden sie wieder. Freunde sehen deine Position nur, wenn du das für sie einschaltest.</p>
     <p>WUP ist gerade in einer Testphase über TestFlight.</p>
-    <h2>Support &amp; Kontakt</h2>
-    <p>Fragen, Fehler oder Wünsche? Schreib uns: <a href="mailto:info@delululand.de">info@delululand.de</a><br>
-    Bitte nenne deinen Anzeigenamen, wenn es um dein Konto geht. Löschen kannst du dein Konto jederzeit selbst in der App: „Mein Level“ → „Konto löschen“.</p>
+    <h2>Hilfe &amp; Kontakt</h2>
+    <p>Fragen, Fehler oder Wünsche? Schreib uns: <a href="mailto:info@delululand.de">info@delululand.de</a>. Nenne bitte deinen Anzeigenamen, wenn es um dein Konto geht.</p>
+    <ul>
+      <li><strong>Live-Position ausschalten:</strong> „Freunde“ → „Standortfreigaben“.</li>
+      <li><strong>Konto löschen:</strong> „Ich“ → „Einstellungen“ → „Konto löschen“.</li>
+      <li><strong>Kein Spot möglich?</strong> WUP braucht dafür deinen Standort. Du erlaubst ihn in den iPhone-Einstellungen unter „WUP“.</li>
+    </ul>
     <h2>Inhalte melden</h2>
-    <p>Spots und Kommentare kannst du direkt in der App melden, Personen blockieren. Wir prüfen Meldungen innerhalb von 24 Stunden. Hinweise auf rechtswidrige Inhalte gehen auch per E-Mail an <a href="mailto:info@delululand.de">info@delululand.de</a>.</p>
+    <p>Spots, Kommentare und Aufnahmen meldest du direkt in der App, Personen kannst du blockieren. Wir prüfen Meldungen innerhalb von 24 Stunden. Hinweise auf rechtswidrige Inhalte gehen auch per E-Mail an <a href="mailto:info@delululand.de">info@delululand.de</a>.</p>
     <h2>Rechtliches</h2>
     <p><a href="nutzungsbedingungen.html">Nutzungsbedingungen WUP</a> · <a href="datenschutz.html">Datenschutzerklärung WUP</a> · <a href="../impressum.html">Impressum</a></p>
   </div>
-</main>''', description="WUP – die Live-Karte für Berlin. Support und Datenschutz.")
+</main>''', description="WUP – die Live-Karte. Support und Datenschutz.")
 
 for name, title in [("impressum.html", "Delululand – Impressum"), ("datenschutz.html", "Delululand – Datenschutz")]:
     inner = main_inner(SITE / name)
